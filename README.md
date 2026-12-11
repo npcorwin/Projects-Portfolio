@@ -1,6 +1,8 @@
 # Projects-Portfolio
 A hub where I will be displaying my projects and artistic portfolio! A work in progress, started my Senior fall and updated ever since.
 
+
+
 ## Professional Pitch
 Hi, my name is Natalie Corwin, and I’m a graduating senior at Lehigh University. For the past
 three years I’ve been studying Computer Science and Graphic Design through the IDEAS
@@ -19,6 +21,8 @@ can sometimes feel very industrial, while design feels more aesthetically focuse
 core, both are a vehicle for human ideas. Whenever I get too caught up in one or the other, I like
 to consider both in tandem. Since human ideas are a method of communication, all I want to do
 with my skills is to communicate value as effectively as possible.
+
+
 
 ## Project Links:
 * [The Barista's Bible:](https://github.com/npcorwin/Barista-Bible)
