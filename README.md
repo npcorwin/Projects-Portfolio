@@ -1,7 +1,7 @@
 # Projects-Portfolio
 A hub where I will be displaying my projects and artistic portfolio! A work in progress, started my Senior fall and updated ever since.
 
-
+<br>
 
 ## Professional Pitch
 Hi, my name is Natalie Corwin, and I’m a graduating senior at Lehigh University. For the past
@@ -22,7 +22,9 @@ core, both are a vehicle for human ideas. Whenever I get too caught up in one or
 to consider both in tandem. Since human ideas are a method of communication, all I want to do
 with my skills is to communicate value as effectively as possible.
 
-
+<br>
 
 ## Project Links:
-* [The Barista's Bible:](https://github.com/npcorwin/Barista-Bible)
+* [The Barista's Bible](https://github.com/npcorwin/Barista-Bible)
+
+<br>
