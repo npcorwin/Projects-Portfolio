@@ -24,7 +24,7 @@ with my skills is to communicate value as effectively as possible.
 
 <br>
 
-## Project Links:
+## Project Links
 * [The Barista's Bible](https://github.com/npcorwin/Barista-Bible)
 
 <br>
